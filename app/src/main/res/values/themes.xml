@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.InternalCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Vibrant & Fresh Color Palette -->
+        <item name="colorPrimary">#00C853</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#B9F6CA</item>
+        <item name="colorOnPrimaryContainer">#003916</item>
+        
+        <item name="colorSecondary">#2979FF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#D1E4FF</item>
+        <item name="colorOnSecondaryContainer">#001B3D</item>
+
+        <item name="colorTertiary">#FF6D00</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#FFDBC9</item>
+        <item name="colorOnTertiaryContainer">#331200</item>
+
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowBackground">#F4FDF6</item>
+    </style>
+
+    <style name="Theme.InternalCalculator" parent="Base.Theme.InternalCalculator" />
+
+    <!-- Special theme for Splash to remove the system logo and show welcome_bg immediately -->
+    <style name="Theme.App.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/welcome_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <!-- On Android 12+, this removes the icon from the system splash screen -->
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@android:color/transparent</item>
+    </style>
+</resources>
